@@ -106,3 +106,51 @@ body {
   text-align: center;
   margin-left: 10%;
 }
+
+@media (min-width: 583px) {
+  .layout {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .layout__col {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  .squares {
+    top: -22px;
+  }
+
+  .square {
+    width: 15vmin;
+    height: 15vmin;
+  }
+
+  .square:last-child {
+    margin-top: 10vmin;
+  }
+
+  .figures__rectangle {
+    width: 20vmin;
+    height: 3vmin;
+  }
+
+  .figures__circle {
+    width: 15vmin;
+    height: 15vmin;
+  }
+
+  .section--rectangle {
+    flex: 1;
+  }
+
+  .reactangle--vertical {
+    background-color: hsl(0, 57%, 49%);
+    width: 30vmin;
+    height: 70vmin;
+    margin-top: 5vmin;
+    margin-left: auto;
+  }
+}
